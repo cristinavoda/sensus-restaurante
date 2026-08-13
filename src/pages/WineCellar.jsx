@@ -7,28 +7,28 @@ const wineRegions = [
       'Una selección que nace de la tierra que nos rodea. Vinos de carácter, paisaje y personalidad.',
     featured: {
       name: 'Cérvoles Garnatxa',
-      image: '/1749477105-vino-cervoles-garnatxa-elle-gourmet-6846e55c94905.avif',
+      image: '/1749477105-vino-cervoles-garnatxa-elle-gourmet-6846e55c94905.PNG',
     },
     wines: [
       {
         name: 'Castell d’Encús · Thalarn',
         image:
-          '/1749477397-vino-castell-d-encus-thalarn-elle-gourmet-ok-6846e7c935b1e.avif',
+          '/1749477397-vino-castell-d-encus-thalarn-elle-gourmet-ok-6846e7c935b1e.PNG',
       },
       {
         name: 'Raimat · Turons de Vallcorba',
         image:
-          '/1749477600-raimat-turons-de-vallcorba-elle-gourmet-6846e8b5beb19.avif',
+          '/1749477600-raimat-turons-de-vallcorba-elle-gourmet-6846e8b5beb19.PNG',
       },
       {
         name: 'Castell del Remei · Oda',
         image:
-          '/1749478014-castell-del-remei-oda-vino-elle-gourmet-6846ea4d12cd6.avif',
+          '/1749478014-castell-del-remei-oda-vino-elle-gourmet-6846ea4d12cd6.PNG',
       },
       {
         name: 'Naltres',
         image:
-          '/1749478319-vino-naltres-elle-gourmet-6846eb7bae32a.avif',
+          '/1749478319-vino-naltres-elle-gourmet-6846eb7bae32a.PNG',
       },
     ],
   },
@@ -42,11 +42,11 @@ const wineRegions = [
     wines: [
       {
         name: 'Ribera del Duero',
-        image: '/Ribera del Duero.webp',
+        image: '/Ribera del Duero.PNG',
       },
       {
         name: 'Scala Dei · Priorat',
-        image: '/scala-dei-prior_1.webp',
+        image: '/scala-dei-prior_1.PNG',
       },
     ],
   },
@@ -59,16 +59,16 @@ const wineRegions = [
       'Una selección de referencias internacionales para acompañar momentos excepcionales.',
     featured: {
       name: 'Château Latour',
-      image: '/chateau latour.webp',
+      image: '/chateau latour.PNG',
     },
     wines: [
       {
         name: 'Château Margaux · 2018',
-        image: '/chateau-margaux-2018-margaux-bordeaux.jpg',
+        image: '/chateau-margaux-2018-margaux-bordeaux.PNG',
       },
       {
         name: 'Sassicaia',
-        image: '/Sassicaia_-_Tavolo_Cantina_copy-600x337.avif',
+        image: '/Sassicaia_-_Tavolo_Cantina_copy-600x337.PNG',
       },
     ],
   },
@@ -82,23 +82,23 @@ const wineRegions = [
     wines: [
       {
         name: 'Gramona Imperial',
-        image: '/botella-de-gramona-imperial-153x300.webp',
+        image: '/botella-de-gramona-imperial-153x300.PNG',
       },
       {
         name: 'Recaredo',
-        image: '/cava-recaredo-86x300.jpg',
+        image: '/cava-recaredo-86x300.PNG',
       },
       {
         name: 'Pere Ventura',
-        image: '/cava-Pere-Ventura-300x300.webp',
+        image: '/cava-Pere-Ventura-300x300.PNG',
       },
       {
         name: 'AT Roca',
-        image: '/at-roca-cava-600x600.webp',
+        image: '/at-roca-cava-600x600.PNG',
       },
       {
         name: 'Mestres',
-        image: '/cava-mestres-151x300.jpg',
+        image: '/cava-mestres-151x300.PNG',
       },
     ],
   },

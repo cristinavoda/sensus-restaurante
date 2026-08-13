@@ -954,11 +954,11 @@ body {
 }
 
 .wine-featured-image {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 3;
 
   overflow: hidden;
 
-  background: var(--sensus-chrome);
+  
 }
 
 .wine-featured-image img {

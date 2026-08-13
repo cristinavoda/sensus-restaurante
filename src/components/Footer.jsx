@@ -34,6 +34,14 @@ function Footer() {
           © {new Date().getFullYear()} Sensus
         </span>
 
+<span className="footer-credit">
+  Diseñado por{' '}
+  <a href="mailto:cristinavoda483@gmail.com">
+    Cristina Voda
+  </a>
+</span>
+ 
+
         <div className="footer-links">
           <a href="/contact">Contacto</a>
           <a href="/reservations">Reservas</a>

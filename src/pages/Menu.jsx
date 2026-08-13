@@ -61,11 +61,13 @@ const menuSections = [
   {
     title: 'Los Postres',
     subtitle: 'El refranero dulce',
+    image: '/peras-vino-tinto.jpg',
     dishes: [
       {
         name: 'El pre-postre',
         description:
-          'Sorbete de sidra asturiana con granizado de manzana verde y apio, diseñado para limpiar los sabores grasos de la carne.',
+          'Pera de Lleida confitada lentamente en vino tinto de Costers del Segre, acompañada de helado de yogur.',
+        
       },
       {
         name: 'El cierre',
@@ -80,11 +82,13 @@ const boiraYMuntanya = [
   {
     category: 'Los Prólogos',
     subtitle: 'Bocados de la llanura',
+    image: '/boira.jpg',
     dishes: [
       {
         name: 'La Niebla de Lleida',
         description:
           'Consomé tibio de caza perfumado con tomillo, acompañado de humo frío de romero que evoca la boira leridana.',
+         
       },
       {
         name: 'El Caracol',
@@ -246,6 +250,7 @@ function Menu() {
                 title={section.category}
                 subtitle={section.subtitle}
                 dishes={section.dishes}
+                image={section.image}
               />
             ))}
 

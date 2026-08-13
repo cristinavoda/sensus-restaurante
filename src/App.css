@@ -389,7 +389,16 @@ body {
 
   transition: transform 0.8s ease;
 }
+.boira-menu-section-image img {
+  width: 100%;
+  height: 480px;
 
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.8s ease;
+}
 .menu-section-image:hover img {
   transform: scale(1.025);
 }

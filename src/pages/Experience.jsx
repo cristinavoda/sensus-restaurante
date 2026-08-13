@@ -65,7 +65,7 @@ function Experience() {
   return (
     <main className="experience-page">
 
-      {/* INTRO */}
+      
 
       <header className="experience-hero">
 
@@ -87,7 +87,7 @@ function Experience() {
       </header>
 
 
-      {/* HISTORIA */}
+     
 
       <section className="experience-story">
 
@@ -102,8 +102,7 @@ function Experience() {
       </section>
 
 
-      {/* BOIRA Y MUNTANYA */}
-
+      
       <section className="experience-boira">
 
         <div className="boira-text">
@@ -128,7 +127,7 @@ function Experience() {
       </section>
 
 
-      {/* CIERRE */}
+      
 
       <section className="experience-closing">
 
